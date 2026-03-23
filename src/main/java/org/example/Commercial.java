@@ -1,12 +1,12 @@
 package org.example;
 
 public class Commercial extends Employe{
-    private double chiffreAffaire;
-    final double base = 5000, part = 3000;
+    protected double chiffreAffaire;
+    protected final double base = 5000, part = 3000;
 
-    public Commercial(String nom, String prenom, int age, int anciennete, double chiffreAffaire )
+    public Commercial(String nom, String prenom, int age, int anciennete, double chiffreAffaire, ReferenceBancaire ref )
     {
-        super(nom,prenom,age,anciennete);
+        super(nom,prenom,age,anciennete,ref);
         this.chiffreAffaire = chiffreAffaire;
     }
     public double calculerBaseSalaire()

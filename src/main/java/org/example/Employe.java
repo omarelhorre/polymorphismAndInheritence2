@@ -3,20 +3,21 @@ package org.example;
 public class Employe {
     protected String nom,prenom;
     protected int age,anciennete;
-    public Employe(String nom, String prenom, int age, int anciennete )
+    protected ReferenceBancaire reference;
+    public Employe(String nom, String prenom, int age, int anciennete,ReferenceBancaire reference )
     {
         this.nom = nom;
         this.prenom = prenom;
         this.age = age;
         this.anciennete = anciennete;
+        this.reference = reference;
     }
     public double calculerBaseSalaire()
     {
         return 0;
     } // pour le polymorphisme
-    public double afficher()
+    public void afficher()
     {
-        return 0;
     } // pour le polymorphisme
 
     public double calculerSalaire()
@@ -26,6 +27,6 @@ public class Employe {
 
     void Afficher()
     {
-        System.out.println("nom: "+ nom + "prenom "+ prenom + "age "+ age + "anncienete "+ anciennete);
+        System.out.println("nom: "+ nom + "prenom "+ prenom + "age "+ age + "anncienete "+ anciennete + "ref" + " " + reference.nomBanque + " " + reference.nomTitulaire + " " + reference.prenomTitulaire + " " + reference.numeroClient );
     }
 }

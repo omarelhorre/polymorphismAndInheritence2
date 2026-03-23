@@ -1,12 +1,12 @@
 package org.example;
 
 public class Manutentionnaire extends Employe{
-    private double nbHeures;
-    final double baseSalaireHoraire = 200;
+    protected double nbHeures;
+    protected final double baseSalaireHoraire = 200;
 
-    public Manutentionnaire(String nom, String prenom, int age, int anciennete, double nbHeures )
+    public Manutentionnaire(String nom, String prenom, int age, int anciennete, double nbHeures,ReferenceBancaire ref )
     {
-        super(nom,prenom,age,anciennete);
+        super(nom,prenom,age,anciennete,ref);
         this.nbHeures = nbHeures;
     }
     public double calculerBaseSalaire()
