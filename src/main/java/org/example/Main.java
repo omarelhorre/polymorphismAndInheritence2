@@ -10,12 +10,14 @@ public class Main {
         Employe e2 = new technicien("kamal ","el horre ", 20, 2,3000,ref);
         Employe e3 = new Manutentionnaire("jamal ","el horre ", 20, 2,3000,ref);
         Employe e4 = new ManutentionnaireARisque("jamalAR ","el horre ", 20, 2,3000,ref);
+        Employe e5 = new Representant("hamid ","el horre ", 20, 2,3000,ref);
+        Employe e6 = new Vendeur("hamid ","el horre ", 20, 2,3000,ref);
         e.Afficher();
         e2.Afficher();
         e3.Afficher();
         e4.Afficher();
-
-
+        e5.Afficher();
+        e6.Afficher();
         Personnel p = new Personnel();
         p.embaucher(e);
         p.embaucher(e2);

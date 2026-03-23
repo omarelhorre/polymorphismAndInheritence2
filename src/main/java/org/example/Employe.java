@@ -16,16 +16,13 @@ public class Employe {
     {
         return 0;
     } // pour le polymorphisme
-    public void afficher()
-    {
-    } // pour le polymorphisme
 
     public double calculerSalaire()
     {
         return 0;
     } // pour le polymorphisme
 
-    void Afficher()
+    public void Afficher()
     {
         System.out.println("nom: "+ nom + "prenom "+ prenom + "age "+ age + "anncienete "+ anciennete + "ref" + " " + reference.nomBanque + " " + reference.nomTitulaire + " " + reference.prenomTitulaire + " " + reference.numeroClient );
     }
